@@ -1,0 +1,8 @@
+services:
+  event_registration.helper:
+    class: Drupal\event_registration\Service\EventHelper
+    arguments: ['@database']
+
+  event_registration.mail:
+    class: Drupal\event_registration\Service\MailService
+    arguments: ['@plugin.manager.mail', '@config.factory']

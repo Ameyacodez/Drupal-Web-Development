@@ -1,0 +1,5 @@
+name: Event Registration
+type: module
+description: Event registration with config, AJAX, mail and admin listing
+core_version_requirement: ^10
+package: Custom

@@ -1,0 +1,26 @@
+# Admin Event Configuration Form
+event_registration.config:
+  path: '/admin/event-config'
+  defaults:
+    _form: '\Drupal\event_registration\Form\EventConfigForm'
+    _title: 'Event Configuration'
+  requirements:
+    _permission: 'administer site configuration'
+
+# Public Event Registration Form
+event_registration.form:
+  path: '/event-register'
+  defaults:
+    _form: '\Drupal\event_registration\Form\EventRegistrationForm'
+    _title: 'Event Registration'
+  requirements:
+    _permission: 'access content'
+
+# Admin Event Listing Form with AJAX filters
+event_registration.admin_filtered:
+  path: '/admin/event-registrations'
+  defaults:
+    _form: '\Drupal\event_registration\Form\AdminListingForm'
+    _title: 'Registrations'
+  requirements:
+    _permission: 'access event registrations'
